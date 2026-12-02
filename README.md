@@ -1,5 +1,7 @@
 # Kasia: Secure, Decentralized, and Fast Messaging
 
+> **Kasia is now archived.** Thank you to everyone who used Kasia, reported bugs, shared ideas, or contributed code. Your support made this project possible.
+
 <div align="center">
   <img src="public/kasia-logo-512.png" alt="Kasia Logo" width="200"/>
 </div>
@@ -11,7 +13,7 @@ Kasia is an encrypted, decentralized, and fast peer-to-peer (P2P) messaging prot
 - **Encryption**: All messages are encrypted to ensure privacy and security.
 - **Decentralization**: No central server controls the network, making it resistant to censorship and outages.
 - **Speed**: Fast message delivery thanks to the underlying Kaspa technology.
-- **Open Source**: The project is open-source, allowing anyone to review, modify, and contribute to the codebase.
+- **Open Source**: Anyone can review, fork, and modify the code.
 
 ## Getting Started
 
@@ -100,8 +102,7 @@ To allow easier on-boarding, Kluster hosts [Kasia Public Infrastructure](https:/
 
 ## Contributing
 
-We welcome contributions from everyone! If you're interested in contributing to Kasia, please read our [Contributing Guide](CONTRIBUTING.md) for detailed instructions on how to get started.
-
+The [Contributing Guide](CONTRIBUTING.md) remains available for anyone continuing the work in a fork.
 
 ## Community and Support
 
